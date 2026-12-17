@@ -9,7 +9,7 @@ data:
     <!DOCTYPE html>
     <html>
     <head><title>GitOps Demo</title></head>
-    <body style="background-color: #2d3436; color: white; font-family: Arial; text-align: center; padding-top: 50px;">
+    <body style="background-color: #0b3d2e; color: white; font-family: Arial; text-align: center; padding-top: 50px;">
       <h1>Hello from Yura!</h1>
       <p>Deployed via ArgoCD - version 1</p>
     </body>
